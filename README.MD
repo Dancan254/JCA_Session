@@ -24,9 +24,9 @@ It is like having a secret code that:
 - Private key - Private key is used to decrypt data.
 
 **Types of Cryptography**   
-**Symmetric Cryptography** - think of it like a house key where the same key locks and unlocks all the doors in the house.
-When to use it: Need for fast encryption of larger files, databases  
-Algorithms: AES is the most recommended algorithm, DES is deprecated, 3DES, Blowfish.
+**Symmetric Cryptography** - think of it like a house key where the same key locks and unlocks all the doors in the house.  
+When to use it: Need for fast encryption of larger files, databases      
+Algorithms: AES is the most recommended algorithm, DES is deprecated, 3DES, Blowfish.   
 
 **Sample**
 ```text
@@ -47,7 +47,7 @@ Algorithms: RSA(most common), ECC(newer, but faster), DSA.
 **Hashing** - Hashing is a one-way function that takes an input and produces a fixed-size output.
 It is used to verify the integrity of data.
 When to use: Password storage, data integrity checking, digital signatures 
-Algorithms: SHA-256 (recommended), MD5 (old, avoid), SHA-3
+Algorithms: SHA-256 (recommended), MD5 (old, avoid), SHA-384
 ```text
     "Hello" + SHA-256 = "X7mK9$pL2@vN4&qR8*tY1"
     "Hello" + MD5 = "X7mK9$pL2@vN4&qR8*tY1"
@@ -84,8 +84,8 @@ Engine classes are high-level APIs that provide a uniform interface to the under
 - MessageDigest - Create the hash values of the data
 - Cipher - Performs encryption and decryption
 - Signature - creates and verifies digital signatures
-- KeGenerator - Generates Symmetric keys
-- KePairGenerator - Generates asymmetric keys
+- KeyGenerator - Generates Symmetric keys
+- KeyPairGenerator - Generates asymmetric keys
 - KeyStore - manages cryptographic keys and certificates
 - SecureRandom - Generates cryptographically strong random numbers
 
@@ -104,7 +104,6 @@ Engine classes are high-level APIs that provide a uniform interface to the under
 - AlgorithmParameterSpec: Interface for algorithm parameters
 - IvParameterSpec: Initialization Vector parameters
 - RSAKeyGenParameterSpec: RSA key generation parameters
-- 
 ### Cryptographic Modes and Padding
 **Cipher Modes**
 - ECB (Electronic Codebook): Simple but insecure for most uses
